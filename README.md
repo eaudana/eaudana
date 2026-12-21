@@ -1,29 +1,162 @@
-<h1 align="center">Hi 👋, I'm Udana Indumini</h1>
-<h3 align="center">A passionate Software Engineering undergraduate from IIT(SriLanka)</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=eaudana&label=Profile%20views&color=0e75b6&style=flat" alt="eaudana" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f766e,100:1e3a8a&text=Udana%20Indumini&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Software%20Engineering%20%C2%B7%20Audio-Visual%20Forensics&descSize=17&descAlignY=60" />
+  <img width="100%" alt="Udana Indumini - Software Engineering, Audio-Visual Forensics" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:5eead4,100:93c5fd&text=Udana%20Indumini&fontColor=0f172a&fontSize=52&fontAlignY=38&desc=Software%20Engineering%20%C2%B7%20Audio-Visual%20Forensics&descSize=17&descAlignY=60" />
+</picture>
 
-<p align="left"> <a href="https://twitter.com/eaudana26" target="blank"><img src="https://img.shields.io/twitter/follow/eaudana26?logo=twitter&style=for-the-badge" alt="eaudana26" /></a> </p>
+<a href="#current-focus"><img alt="Final-year software engineering student. Teaching machines to spot deepfakes. Building for web and mobile." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=620&lines=Final-year+software+engineering+student;Teaching+machines+to+spot+deepfakes;Building+for+web+and+mobile" /></a>
 
-- 🌱 I’m currently learning **React** and **React-Native**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/udana-indumini-2a9b07255)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eaudana@gmail.com)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00A35C?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/udana_20221179)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/eaudana26)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ea_udana)
 
-- 📫 How to reach me **eaudana@gmail.com**
+**[About](#about)** · **[Current focus](#current-focus)** · **[Projects](#projects)** · **[Toolbox](#toolbox)** · **[GitHub activity](#github-activity)** · **[Say hello](#say-hello)**
 
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/eaudana26" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="eaudana26" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/udana indumini" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="udana indumini" height="30" width="40" /></a>
-<a href="https://fb.com/udana indumini" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="udana indumini" height="30" width="40" /></a>
-<a href="https://instagram.com/ea_udana" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ea_udana" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/udana_20221179" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="udana_20221179" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## About
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=eaudana&show_icons=true&locale=en&layout=compact" alt="eaudana" /></p>
+Hi, I'm Udana 👋 I'm a final-year Software Engineering undergraduate at the Institute of Information Technology (IIT), Sri Lanka, studying for a University of Westminster degree.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=eaudana&show_icons=true&locale=en" alt="eaudana" /></p>
+- 🔬 Researching **multimodal deepfake detection** for my final year project
+- 🌱 Learning **React** and **React Native**
+- 📍 Based in Panadura, Sri Lanka (UTC+05:30)
+- 💬 Ask me about deepfakes, explainable AI, or Android development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=eaudana&" alt="eaudana" /></p>
+## Current focus
+
+**Can the way someone speaks reveal that a video is fake?**
+
+My final year project looks at whether what you *hear* matches what you *see*. It combines audio and visual evidence rather than relying on either one alone.
+
+```mermaid
+flowchart LR
+    V([Video]) --> A[Audio stream]
+    V --> F[Face and lip frames]
+    A --> AF[Speech features]
+    F --> VF[Visual features]
+    AF --> X{Do they agree?}
+    VF --> X
+    X -->|Consistent| R([Likely real])
+    X -->|Mismatch| D([Likely fake])
+```
+
+<details>
+<summary><b>🧠 Why combine audio and video?</b></summary>
+<br>
+
+A fake can look convincing frame by frame and sound convincing on its own. Getting the two to line up as naturally as real speech is a separate problem, and that relationship gives a detector something extra to check.
+
+</details>
+
+<details>
+<summary><b>🧪 What am I working with?</b></summary>
+<br>
+
+| Area | Tools and data |
+| :-- | :-- |
+| Visual features | DINOv2, MediaPipe |
+| Audio processing | librosa, FFmpeg |
+| Datasets | FakeAVCeleb, FaceForensics++ |
+
+</details>
+
+<details>
+<summary><b>⚠️ What makes it hard?</b></summary>
+<br>
+
+- **Compression:** re-encoded video can lose the fine detail detectors depend on.
+- **Generalization:** a detector can do well on one dataset and struggle on another.
+- **Legitimate dubbing:** dubbed audio doesn't match the lips, but that doesn't make the video a deepfake.
+
+</details>
+
+## Projects
+
+<details open>
+<summary><b>🎭 Multimodal deepfake detection</b> · in progress</summary>
+<br>
+
+Final year research project on audio-visual forensics.
+
+`Python` `DINOv2` `MediaPipe` `librosa`
+
+</details>
+
+<details>
+<summary><b>🕵️ DeepAgent</b> · scam video detection</summary>
+<br>
+
+Analyzes what is said and who is speaking, then fuses the signals with a Random Forest to flag scam videos.
+
+`Python` `BERT` `Whisper` `Resemblyzer` `Random Forest`
+
+</details>
+
+<details>
+<summary><b>🔍 Explainable AI for deepfakes</b> · research exploration</summary>
+<br>
+
+Explored how to show *why* a model calls something fake, across both audio and video.
+
+`SHAP` `LIME` `Grad-CAM++`
+
+</details>
+
+➡️ **[Browse all my repositories](https://github.com/eaudana?tab=repositories)**
+
+## Toolbox
+
+**Languages**
+
+![Python, Java, Kotlin, C#, JavaScript, TypeScript, HTML and CSS](https://skillicons.dev/icons?i=py,java,kotlin,cs,js,ts,html,css)
+
+**Frameworks, cloud and tools**
+
+![React, .NET, Android Studio, Firebase, Google Cloud, Git and Postman](https://skillicons.dev/icons?i=react,dotnet,androidstudio,firebase,gcp,git,postman)
+
+**Also:** Microsoft SQL Server
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=eaudana&theme=transparent&hide_border=true&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=E2E8F0&sideNums=E2E8F0&currStreakNum=E2E8F0&dates=94A3B8" />
+  <img alt="GitHub contribution streak for eaudana" src="https://streak-stats.demolab.com?user=eaudana&theme=transparent&hide_border=true&ring=0F766E&fire=0F766E&currStreakLabel=0F766E&sideLabels=1E293B&sideNums=1E293B&currStreakNum=1E293B&dates=64748B" />
+</picture>
+
+<details>
+<summary><b>📊 Most used languages</b></summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eaudana&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=14B8A6&text_color=E2E8F0" />
+  <img alt="Most used languages for eaudana" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eaudana&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=1E293B" />
+</picture>
+
+</details>
+
+</div>
+
+## Say hello
+
+Pick one and it opens an email with the subject filled in:
+
+| I want to... | Click |
+| :-- | :-- |
+| 💡 Share a paper or idea | [Send an email](mailto:eaudana@gmail.com?subject=Paper%20or%20idea) |
+| 🤝 Collaborate | [Send an email](mailto:eaudana@gmail.com?subject=Collaboration%20idea) |
+| 💼 Talk about a role | [Send an email](mailto:eaudana@gmail.com?subject=Opportunity) |
+
+<div align="center">
+<br>
+
+**Thanks for stopping by!** · [Back to top ↑](#about)
+
+</div>
